@@ -64,7 +64,7 @@ public class Produk implements DapatDiskon {
     @Override
     public String toString() {
         return String.format(Locale.forLanguageTag(LOCALE_ID),
-                "Produk[Kode: %s | Nama: %s | Harga: Rp %,.0f]",
+                "Produk<%s, \"%s\", Rp %,.0f>",
                 kodeProduk, namaProduk, harga);
     }
 

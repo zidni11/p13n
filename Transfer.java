@@ -30,12 +30,12 @@ public class Transfer extends Pembayaran implements Invoice {
      */
     @Override
     public void cetakInvoice() {
-        System.out.println("=== INVOICE TRANSFER BANK ===");
-        System.out.println("Nomor Transaksi : " + nomor);
-        System.out.println("Bank            : " + bank);
-        System.out.println("Jumlah          : " + formatRupiah(jumlah));
+        System.out.println("** INVOICE TRANSFER BANK **");
+        System.out.println("No. Trx         : " + nomor);
+        System.out.println("Bank Tujuan     : " + bank);
+        System.out.println("Nominal         : " + formatRupiah(jumlah));
         System.out.println("Biaya Admin     : " + formatRupiah(hitungBiaya()));
         System.out.println("Total Tagihan   : " + formatRupiah(hitungTotalBayar()));
-        System.out.println("Detail          : " + detailPembayaran());
+        System.out.println("Rincian         : " + detailPembayaran());
     }
 }

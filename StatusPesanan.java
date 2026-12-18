@@ -2,10 +2,10 @@
  * Status perjalanan sebuah pesanan/transaksi.
  */
 public enum StatusPesanan {
-    BARU("Pesanan baru dibuat"),
-    DIBAYAR("Pesanan sudah dibayar"),
-    DIKIRIM("Pesanan sedang dikirim"),
-    SELESAI("Pesanan sudah selesai");
+    BARU("Transaksi baru dibuat"),
+    DIBAYAR("Pembayaran diterima"),
+    DIKIRIM("Barang dalam pengiriman"),
+    SELESAI("Transaksi tuntas");
 
     private final String keterangan;
 

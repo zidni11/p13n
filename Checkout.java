@@ -52,10 +52,10 @@ public class Checkout {
             }
             double diskon = item.hitungDiskon(persenDiskon);
             double hargaAkhir = item.hitungHargaSetelahDiskon(persenDiskon);
-            System.out.println("Objek       : " + item);
-            System.out.println("Diskon      : " + persenDiskon + "%");
-            System.out.println("Potongan    : " + Pembayaran.formatRupiah(diskon));
-            System.out.println("Harga Akhir : " + Pembayaran.formatRupiah(hargaAkhir));
+            System.out.println("  >> " + item);
+            System.out.println("     Persen Diskon  : " + persenDiskon + "%");
+            System.out.println("     Nilai Potongan : " + Pembayaran.formatRupiah(diskon));
+            System.out.println("     Harga Akhir    : " + Pembayaran.formatRupiah(hargaAkhir));
             System.out.println(Pembayaran.GARIS_PEMISAH);
         }
     }

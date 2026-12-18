@@ -30,11 +30,11 @@ public class EWallet extends Pembayaran implements Struk {
      */
     @Override
     public void cetakStruk() {
-        System.out.println("=== STRUK E-WALLET ===");
-        System.out.println("Nomor  : " + nomor);
-        System.out.println("Akun   : " + namaAkun);
-        System.out.println("Jumlah : " + formatRupiah(jumlah));
-        System.out.println("Biaya  : " + formatRupiah(hitungBiaya()));
-        System.out.println("Total  : " + formatRupiah(hitungTotalBayar()));
+        System.out.println("** STRUK E-WALLET **");
+        System.out.println("No. Trx       : " + nomor);
+        System.out.println("Akun E-Wallet : " + namaAkun);
+        System.out.println("Nominal       : " + formatRupiah(jumlah));
+        System.out.println("Biaya Layanan : " + formatRupiah(hitungBiaya()));
+        System.out.println("Total Akhir   : " + formatRupiah(hitungTotalBayar()));
     }
 }

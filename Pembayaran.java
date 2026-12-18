@@ -2,7 +2,7 @@ import java.util.Locale;
 
 public abstract class Pembayaran implements DapatDibayar {
     /** Garis pemisah yang dipakai pada keluaran transaksi. */
-    public static final String GARIS_PEMISAH = "-----------------------------------";
+    public static final String GARIS_PEMISAH = "===================================";
 
     private static final String LOCALE_ID = "id-ID";
     private static final String PESAN_NOMOR_KOSONG = "Nomor transaksi tidak boleh kosong";
@@ -85,12 +85,13 @@ public abstract class Pembayaran implements DapatDibayar {
         final long biaya = hitungBiaya();
         final double total = jumlah + (double) biaya;
 
-        System.out.println("Nomor Transaksi : " + nomor);
-        System.out.println("Jumlah          : " + formatRupiah(jumlah));
-        System.out.println("Biaya           : " + formatRupiah(biaya));
-        System.out.println("Total           : " + formatRupiah(total));
-        System.out.println("Status          : " + status.getKeterangan());
-        System.out.println("Detail          : " + detailPembayaran());
+        System.out.println("+--- Transaksi " + nomor + " ---");
+        System.out.println("| Nominal     : " + formatRupiah(jumlah));
+        System.out.println("| Biaya       : " + formatRupiah(biaya));
+        System.out.println("| Total Bayar : " + formatRupiah(total));
+        System.out.println("| Status      : " + status.getKeterangan());
+        System.out.println("| Keterangan  : " + detailPembayaran());
+        System.out.println("+----------------------------------");
     }
 
     protected static String formatRupiah(double nilai) {
